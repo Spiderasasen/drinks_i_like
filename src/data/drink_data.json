@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "typeDrink": "Beer",
+    "name": "Coors Light",
+    "alcoholPercentage": 4.2,
+    "price": 6
+  }
+]
